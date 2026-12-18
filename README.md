@@ -10,6 +10,9 @@ This is an independent community port and is not affiliated with or endorsed by 
 - Minecraft Forge 47.x
 - Create 6.0.8 for Minecraft 1.20.1
 - Client side only; install it in the client mod list.
+- Use the main Forge JAR, not the slim development build. The main artifact includes
+  [MixinExtras Forge](https://github.com/LlamaLad7/MixinExtras) 0.5.0 via Forge Jar-in-Jar.
+  Its MIT license is retained in the nested library. No extra download is required.
 
 ## What it changes
 
@@ -42,6 +45,6 @@ Use Java 17 and run `gradlew build`. The build targets Forge 1.20.1 and depends 
 
 ## Credits and license
 
-The port is based on LiukRast's [MIT-licensed Smart Bounds source](https://github.com/LIUKRAST/SmartBounds). The MIT license text and copyright notice are retained in `LICENSE`.
+The port is based on LiukRast's [MIT-licensed Smart Bounds source](https://github.com/LIUKRAST/SmartBounds). The MIT license text and copyright notice are retained in `LICENSE` and `META-INF/LICENSE` in the main JAR.
 
 AI assistance was used in preparing this unofficial Forge port.
