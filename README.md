@@ -47,4 +47,3 @@ Use Java 17 and run `gradlew build`. The build targets Forge 1.20.1 and depends 
 
 The port is based on LiukRast's [MIT-licensed Smart Bounds source](https://github.com/LIUKRAST/SmartBounds). The MIT license text and copyright notice are retained in `LICENSE` and `META-INF/LICENSE` in the main JAR.
 
-AI assistance was used in preparing this unofficial Forge port.
